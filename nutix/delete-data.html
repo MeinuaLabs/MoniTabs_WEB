@@ -49,7 +49,7 @@
   <div class="wrap">
     <span class="eyebrow-pill" style="background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.08)"><span class="dot" style="background:var(--mt-purple);box-shadow:0 0 8px var(--mt-purple)"></span>Nutix · Legal</span>
     <h1>Delete your Nutix data</h1>
-    <p class="updated">Last updated: November 11, 2026</p>
+    <p class="updated">Last updated: December 5, 2026</p>
   </div>
 </section>
 
@@ -66,31 +66,32 @@
 
     <article class="legal-article">
       <h2 id="about">Nutix: Nut &amp; Bolt Sort Puzzle by Meinua Labs</h2>
-      <div class="callout">This page explains how to delete the data collected by the game <strong>Nutix: Nut &amp; Bolt Sort Puzzle</strong>, published on Google Play by <strong>Meinua Labs</strong>. The game has no user accounts: you never sign in, and we never ask for your name or e-mail.</div>
+      <div class="callout">This page explains how to delete the data collected by the game <strong>Nutix: Nut &amp; Bolt Sort Puzzle</strong>, published on Google Play by <strong>Meinua Labs</strong>. The game has no user accounts of its own: you never create one, and we never ask for your e-mail. If you use Google Play Games, the game connects to it automatically (see the Privacy Policy).</div>
 
       <h2 id="steps">How to request deletion</h2>
       <ol>
-        <li>Find your <strong>invite code</strong> (8 letters and numbers). It is the only way we can find your data, because the game has no accounts.
+        <li>Find your <strong>player code</strong> (also called invite code: 8 letters and numbers). It is the only way we can find your data, because the game has no accounts.
           <ul>
-            <li>Version 1.0.2 and newer: open Nutix → <strong>Settings</strong>; the code is shown under <strong>Invite friends</strong>.</li>
+            <li>Version 1.0.2 and newer: open Nutix → <strong>Settings</strong>; the code is shown under <strong>Invite Friends</strong> ("Your code").</li>
             <li>Older versions: tap <strong>Invite friends</strong> and share the message to yourself (for example to Notes or e-mail). The code is the last part of the link, after <code>invite_code</code>.</li>
           </ul>
         </li>
-        <li>Send an e-mail to <a href="mailto:meinua.labs@gmail.com?subject=Nutix%20-%20delete%20my%20data">meinua.labs@gmail.com</a> with the subject <strong>"Nutix – delete my data"</strong> and your invite code in the message.</li>
+        <li>Send an e-mail to <a href="mailto:meinua.labs@gmail.com?subject=Nutix%20-%20delete%20my%20data">meinua.labs@gmail.com</a> with the subject <strong>"Nutix – delete my data"</strong> and your player code in the message.</li>
         <li>We delete your data and confirm by e-mail within <strong>30 days</strong>.</li>
       </ol>
-      <p>If you cannot open the game anymore, e-mail us anyway and describe the request; without the invite code we may not be able to identify your data.</p>
+      <p>If you cannot open the game anymore, e-mail us anyway and describe the request; without the player code we may not be able to identify your data.</p>
 
       <h2 id="deleted">What is deleted</h2>
       <ul>
-        <li>Your <strong>anonymous player ID</strong> (Firebase Authentication) and your <strong>invite code</strong>.</li>
+        <li>Your <strong>player ID</strong> (Firebase Authentication) and your <strong>player code</strong>, including the link to your <strong>Google Play Games player ID</strong> and the gamer name and profile picture stored with it.</li>
         <li>Your <strong>invite records</strong> in our database (Cloud Firestore): who invited you and which friends you invited.</li>
-        <li>We also ask Google Firebase to delete the <strong>analytics and crash data</strong> linked to your app instance, where it can be identified.</li>
+        <li>The <strong>analytics data</strong> (Firebase Analytics) linked to your player code, and we ask Google Firebase to delete the crash data linked to it, where it can be identified.</li>
       </ul>
 
       <h2 id="kept">What is kept, and for how long</h2>
       <ul>
-        <li><strong>Game progress, coins and settings</strong> are stored only on your phone, not on our servers. They are deleted when you <strong>uninstall the game</strong> or clear its data (Android Settings → Apps → Nutix → Storage → Clear data).</li>
+        <li><strong>Game progress, coins and settings</strong> are stored on your phone, not on our servers. They are deleted when you <strong>uninstall the game</strong> or clear its data (Android Settings → Apps → Nutix → Storage → Clear data).</li>
+        <li><strong>Cloud save and achievements</strong> (only if you use Google Play Games) are stored in <strong>your Google account</strong>, not on our servers. You can delete them yourself in the <strong>Google Play Games</strong> settings on your phone (for example "Delete Play Games account &amp; data", or the game's data only).</li>
         <li><strong>Analytics data</strong> (Firebase Analytics) that cannot be linked to you is deleted automatically after at most <strong>14 months</strong>. <strong>Crash reports</strong> (Firebase Crashlytics) are kept for up to 90 days.</li>
         <li><strong>Ad data</strong> is processed by Google AdMob under Google's own privacy policy. You can reset or delete your Advertising ID in Android Settings → Privacy → Ads.</li>
         <li><strong>Purchases</strong> made through Google Play are kept by Google Play under its own terms.</li>
