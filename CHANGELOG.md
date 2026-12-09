@@ -5,6 +5,8 @@ Also log things done **outside git**: Play Console, YouTube Studio, AdMob, deplo
 
 | Date | Change | Where | Expected effect |
 |---|---|---|---|
+| 2026-12-09 | Nutix privacy, terms and delete-data pages in the Nutix style (Nutix header, icon, purple/gold, Nutix footer; shared nutix/nutix.css); game name updated to "Nutix: Metal Nut Sort Puzzle" (Play title) | live | one look for all Nutix pages; correct app name |
+| 2026-12-09 | "Nutix puzzle game" link in the footer of all MoniTabs pages (EN + KO) | live | Google finds and ranks /nutix/ sooner |
 | 2026-12-09 | New page /nutix/: Nutix landing page (banner, 8 screenshots, how to play, features, Play buttons with UTM `monitabs_web / nutix_page`, MobileApplication schema, share preview); sitemap updated | live | Google finds Nutix for "nutix" searches; tracked installs |
 | 2026-12-09 | Developer name "Meinua Labs" → "Menua Labs" on all pages (footers, schema author, Nutix legal pages, llms.txt); email and package ids unchanged | live | matches the new Play developer name |
 | 2026-11-19 | llms.txt rewritten (who it's for, all features, privacy, price, fair comparison, FAQ, guides); backup file named JSON, not .monitabs (EN + KO home, checked in code) | live | AI tools describe the app correctly; true claims |
