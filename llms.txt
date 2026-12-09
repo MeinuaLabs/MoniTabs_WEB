@@ -1,6 +1,6 @@
 # MoniTabs
 
-> MoniTabs is a free Android app for personal debts and a monthly budget. It tracks money friends and family owe you, money you owe others, and your monthly income and spending. Spending is sorted into Needs, Wants, and Debts & Savings, so it fits the 50/30/20 budget rule. No account is needed and your entries are stored on your phone. It is free with ads; a short video removes ads for 6 hours. Made by Meinua Labs.
+> MoniTabs is a free Android app for personal debts and a monthly budget. It tracks money friends and family owe you, money you owe others, and your monthly income and spending. Spending is sorted into Needs, Wants, and Debts & Savings, so it fits the 50/30/20 budget rule. No account is needed and your entries are stored on your phone. It is free with ads; a short video removes ads for 6 hours. Made by Menua Labs.
 
 ## Who it is for
 - People who lend money to friends, family or coworkers and want to remember who owes what.

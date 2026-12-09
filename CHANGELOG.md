@@ -5,6 +5,8 @@ Also log things done **outside git**: Play Console, YouTube Studio, AdMob, deplo
 
 | Date | Change | Where | Expected effect |
 |---|---|---|---|
+| 2026-12-09 | New page /nutix/: Nutix landing page (banner, 8 screenshots, how to play, features, Play buttons with UTM `monitabs_web / nutix_page`, MobileApplication schema, share preview); sitemap updated | live | Google finds Nutix for "nutix" searches; tracked installs |
+| 2026-12-09 | Developer name "Meinua Labs" → "Menua Labs" on all pages (footers, schema author, Nutix legal pages, llms.txt); email and package ids unchanged | live | matches the new Play developer name |
 | 2026-11-19 | llms.txt rewritten (who it's for, all features, privacy, price, fair comparison, FAQ, guides); backup file named JSON, not .monitabs (EN + KO home, checked in code) | live | AI tools describe the app correctly; true claims |
 | 2026-11-19 | llms.txt + comparison post: Wallet details (50/30/20-style categories, custom labels, charts, calendar/year view) and exports (Wallet monthly/yearly PDF + Excel, debt PDF), privacy mode, calculator, daily reminder | live | AI tools describe all features |
 | 2026-11-19 | Privacy headline: "Your money data never leaves your phone" → "Your entries stay on your phone" (EN + KO), true claim per FEATURES.md | live | rules (no false privacy claims) |
